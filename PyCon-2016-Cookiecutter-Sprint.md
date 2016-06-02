@@ -29,8 +29,15 @@ If you need some advice as to what to do, here's a few suggestions based on your
   * Testing existing templates
   * Helping write or test tutorials
 * **Beginner**:
-  * Creating/updating templates, working on low-hanging fruit in Cookiecutter, Cookiecutter PyPackage, Cookiecutter Django, helping write or test tutorials
-* **Intermediate to Advanced**:  Creating/updating templates, triaging Cookiecutter pull requests, working on Cookiecutter PyPackage, Cookiecutter Django, write tutorials, cooking up and documenting tricks and tips for Cookiecutter in the [advanced usage](http://cookiecutter.readthedocs.io/en/latest/advanced_usage.html) page.
+  * Creating/updating templates
+  * working on low-hanging fruit in Cookiecutter, Cookiecutter PyPackage, Cookiecutter Django
+  * helping write or test tutorials
+* **Intermediate to Advanced**:
+  * Creating/updating templates
+  * triaging Cookiecutter pull requests
+  * working on Cookiecutter PyPackage, Cookiecutter Django
+  * write tutorials
+  * cooking up and documenting tricks and tips for Cookiecutter in the [advanced usage](http://cookiecutter.readthedocs.io/en/latest/advanced_usage.html) page.
 
 Here are suggestions for Cookiecutter templates woefully underrepresented in the Cookiecutter ecosystem:
 
@@ -45,5 +52,4 @@ Here are suggestions for Cookiecutter templates woefully underrepresented in the
 * [Contributing document](http://cookiecutter.readthedocs.io/en/latest/contributing.html) for Cookiecutter itself
 * [Contributing document](https://github.com/pydanny/cookiecutter-django/blob/master/CONTRIBUTING.rst) for Cookiecutter Django
 * Add your own!
-
 
