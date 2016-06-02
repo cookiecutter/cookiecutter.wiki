@@ -29,10 +29,10 @@ Anything you want!
 If you need some advice as to what to do, here are a few suggestions based on your self-assigned level:
 
 * **Very new to programming**:
-  * Testing existing Cookiecutter project templates
+  * Trying existing Cookiecutter project templates
   * Helping write or test tutorials
 * **Beginner**:
-  * Creating/updating Cookiecutter project templates
+  * Creating or working on Cookiecutter project templates
   * Working on low-hanging fruit in Cookiecutter, Cookiecutter PyPackage, Cookiecutter Django
   * Helping write or test tutorials
 * **Intermediate to Advanced**:
@@ -42,10 +42,11 @@ If you need some advice as to what to do, here are a few suggestions based on yo
   * Working on Cookiecutter PyPackage, Cookiecutter Django
   * Write tutorials
   * Cooking up and documenting tricks and tips for Cookiecutter in the [advanced usage](http://cookiecutter.readthedocs.io/en/latest/advanced_usage.html) page.
+  * Helping beginners choose things to sprint on and making sure they don't get stuck.
 
-Here are suggestions for Cookiecutter templates woefully underrepresented in the Cookiecutter ecosystem:
+Here are suggestions for Cookiecutter project templates woefully underrepresented in the Cookiecutter ecosystem:
 
-* Anything to do with scientific python (see Carol Willing)
+* Anything to do with scientific Python (see Carol Willing)
 * Twisted project templates
 * Tornado project templates
 * Django + React (Cookiecutter Django has https://github.com/pydanny/cookiecutter-django/issues/538)
@@ -56,4 +57,3 @@ Here are suggestions for Cookiecutter templates woefully underrepresented in the
 * [Contributing document](http://cookiecutter.readthedocs.io/en/latest/contributing.html) for Cookiecutter itself
 * [Contributing document](https://github.com/pydanny/cookiecutter-django/blob/master/CONTRIBUTING.rst) for Cookiecutter Django
 * Add your own!
-
