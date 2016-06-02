@@ -33,5 +33,11 @@ Here are suggestions for Cookiecutter templates woefully underrepresented in the
 * Anything to do with scientific python (see Carol Willing)
 * Twisted project templates
 * Tornado project templates
+* Django + React (Cookiecutter Django has https://github.com/pydanny/cookiecutter-django/issues/538)
 
+## How to contribute to existing project 
+
+* [Contributing document](http://cookiecutter.readthedocs.io/en/latest/contributing.html) for Cookiecutter itself
+* [Contributing document](https://github.com/pydanny/cookiecutter-django/blob/master/CONTRIBUTING.rst) for Cookiecutter Django
+* [Contributing document](https://github.com/pydanny/cookiecutter-django/blob/master/CONTRIBUTING.rst) for Cookiecutter Django
 
