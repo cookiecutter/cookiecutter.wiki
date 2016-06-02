@@ -21,12 +21,11 @@ Slack: https://pyconsprints.slack.com/messages/cookiecutter/
 
 Anything you want!
 
-If you need some advice as to where to go, here's some suggestions based on your self-assigned level:
+If you need some advice as to what to do, here's a few suggestions based on your self-assigned level:
 
-* **Very new to programming**: ???
-* **Beginner**: Creating/updating own templates, working on low-hanging fruit in Cookiecutter, Cookiecutter PyPackage, Cookiecutter Django
-* **Intermediate to Advanced**:  Creating/updating own templates, triaging Cookiecutter pull requests, working on Cookiecutter PyPackage, Cookiecutter Django
-* **Advanced**: Creating new own templates, triaging Cookiecutter pull requests, working on Cookiecutter
+* **Very new to programming**: Testing existing templates, helping write or test tutorials
+* **Beginner**: Creating/updating templates, working on low-hanging fruit in Cookiecutter, Cookiecutter PyPackage, Cookiecutter Django, helping write or test tutorials
+* **Intermediate to Advanced**:  Creating/updating templates, triaging Cookiecutter pull requests, working on Cookiecutter PyPackage, Cookiecutter Django, write tutorials, cooking up and documenting tricks and tips for Cookiecutter in the [advanced usage](http://cookiecutter.readthedocs.io/en/latest/advanced_usage.html) page.
 
 Here are suggestions for Cookiecutter templates woefully underrepresented in the Cookiecutter ecosystem:
 
@@ -34,10 +33,12 @@ Here are suggestions for Cookiecutter templates woefully underrepresented in the
 * Twisted project templates
 * Tornado project templates
 * Django + React (Cookiecutter Django has https://github.com/pydanny/cookiecutter-django/issues/538)
+* Add your own!
 
-## How to contribute to existing project 
+## How to contribute to existing projects
 
 * [Contributing document](http://cookiecutter.readthedocs.io/en/latest/contributing.html) for Cookiecutter itself
 * [Contributing document](https://github.com/pydanny/cookiecutter-django/blob/master/CONTRIBUTING.rst) for Cookiecutter Django
-* [Contributing document](https://github.com/pydanny/cookiecutter-django/blob/master/CONTRIBUTING.rst) for Cookiecutter Django
+* Add your own!
+
 
