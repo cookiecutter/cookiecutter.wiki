@@ -5,17 +5,18 @@ A command-line utility that creates projects from cookiecutters (project templat
 There are two components to the Cookiecutter project:
 
 1. [Cookiecutter](https://github.com/audreyr/cookiecutter), the engine that powers the templates.
-2. Cookiecutters, the templates used by Cookiecutter to create projects. These include Cookiecutter PyPackage, Cookiecutter Django, and more
+2. Cookiecutter project templates: [Cookiecutter PyPackage](https://github.com/audreyr/cookiecutter-pypackage), [Cookiecutter Django](https://github.com/pydanny/cookiecutter-django), and more.
 
 ## Sprint Leads
 
 * Daniel Roy Greenfeld - Main sprint leader, helping people find fun things to do or pairing individuals into groups. 
 * Audrey Roy Greenfeld
 * Elias Dorneles
+* You? (If you maintain another Cookiecutter template not listed above, you can lead a sprint on your template.)
 
 ## Communicate
 
-Join us at PyCon US or online June 2-5, 2016. We'll be online from roughly 9am to 6pm PST every day.
+Join us at PyCon US (look for the Cookiecutter sign) or online June 2-5, 2016. We'll be online from roughly 9am to 6pm PST every day.
 
 * https://gitter.im/audreyr/cookiecutter
 * https://gitter.im/pydanny/cookiecutter-django
