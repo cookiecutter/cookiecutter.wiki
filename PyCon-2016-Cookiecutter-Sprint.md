@@ -7,13 +7,11 @@ There are two components to the Cookiecutter project:
 1. [Cookiecutter](https://github.com/audreyr/cookiecutter), the engine that powers the templates.
 2. Cookiecutters, the templates used by Cookiecutter to create projects. These include Cookiecutter PyPackage, Cookiecutter Django, and more
 
-## Project Leads
+## Sprint Leads
 
+* Daniel Roy Greenfeld - Main sprint leader, helping people find fun things to do or pairing individuals into groups. 
 * Audrey Roy Greenfeld
-* Daniel Roy Greenfeld
 * Elias Dorneles
-
-Daniel Roy Greenfeld will be the sprint leader, helping people find fun things to do or pairing individuals into groups. 
 
 ## Communicate
 
@@ -28,18 +26,19 @@ Anything you want!
 If you need some advice as to what to do, here's a few suggestions based on your self-assigned level:
 
 * **Very new to programming**:
-  * Testing existing templates
+  * Testing existing Cookiecutter project templates
   * Helping write or test tutorials
 * **Beginner**:
-  * Creating/updating templates
-  * working on low-hanging fruit in Cookiecutter, Cookiecutter PyPackage, Cookiecutter Django
-  * helping write or test tutorials
+  * Creating/updating Cookiecutter project templates
+  * Working on low-hanging fruit in Cookiecutter, Cookiecutter PyPackage, Cookiecutter Django
+  * Helping write or test tutorials
 * **Intermediate to Advanced**:
-  * Creating/updating templates
-  * triaging Cookiecutter pull requests
-  * working on Cookiecutter PyPackage, Cookiecutter Django
-  * write tutorials
-  * cooking up and documenting tricks and tips for Cookiecutter in the [advanced usage](http://cookiecutter.readthedocs.io/en/latest/advanced_usage.html) page.
+  * Improve documentation (especially needed!)
+  * Creating/updating Cookiecutter project templates
+  * Triaging Cookiecutter pull requests
+  * Working on Cookiecutter PyPackage, Cookiecutter Django
+  * Write tutorials
+  * Cooking up and documenting tricks and tips for Cookiecutter in the [advanced usage](http://cookiecutter.readthedocs.io/en/latest/advanced_usage.html) page.
 
 Here are suggestions for Cookiecutter templates woefully underrepresented in the Cookiecutter ecosystem:
 
