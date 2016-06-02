@@ -28,13 +28,6 @@ Anything you want!
 
 If you need some advice as to what to do, here are a few suggestions based on your self-assigned level:
 
-* **Very new to programming**:
-  * Trying existing Cookiecutter project templates
-  * Helping write or test tutorials
-* **Beginner**:
-  * Creating or working on Cookiecutter project templates
-  * Working on low-hanging fruit in Cookiecutter, Cookiecutter PyPackage, Cookiecutter Django
-  * Helping write or test tutorials
 * **Intermediate to Advanced**:
   * Improve documentation (especially needed!)
   * Creating/updating Cookiecutter project templates
@@ -43,6 +36,13 @@ If you need some advice as to what to do, here are a few suggestions based on yo
   * Write tutorials
   * Cooking up and documenting tricks and tips for Cookiecutter in the [advanced usage](http://cookiecutter.readthedocs.io/en/latest/advanced_usage.html) page.
   * Helping beginners choose things to sprint on and making sure they don't get stuck.
+* **Beginner**:
+  * Creating or working on Cookiecutter project templates
+  * Working on low-hanging fruit in Cookiecutter, Cookiecutter PyPackage, Cookiecutter Django
+  * Helping write or test tutorials
+* **Very new to programming**:
+  * Trying existing Cookiecutter project templates
+  * Helping write or test tutorials
 
 Here are suggestions for Cookiecutter project templates woefully underrepresented in the Cookiecutter ecosystem:
 
