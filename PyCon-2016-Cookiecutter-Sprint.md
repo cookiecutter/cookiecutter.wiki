@@ -5,7 +5,6 @@ Join us at PyCon US upstairs in Portland Ballroom 253 (look for the Cookiecutter
 * https://gitter.im/pydanny/cookiecutter-sprints
 * https://gitter.im/audreyr/cookiecutter (core)
 * https://gitter.im/pydanny/cookiecutter-django
-* https://gitter.im/audreyr/cookiecutter-pypackage
 
 ## What is Cookiecutter?
 
