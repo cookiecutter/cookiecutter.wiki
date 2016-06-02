@@ -17,7 +17,9 @@ Daniel Roy Greenfeld will be the sprint leader, helping people find fun things t
 
 ## Communicate
 
-Slack: https://pyconsprints.slack.com/messages/cookiecutter/
+* https://gitter.im/audreyr/cookiecutter
+* https://gitter.im/pydanny/cookiecutter-django
+* https://gitter.im/audreyr/cookiecutter-pypackage
 
 ## What Should You Work On?
 
