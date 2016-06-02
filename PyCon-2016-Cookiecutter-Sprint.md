@@ -15,6 +15,8 @@ There are two components to the Cookiecutter project:
 
 ## Communicate
 
+Join us at PyCon US or online June 2-5, 2016. We'll be online from roughly 9am to 6pm PST every day.
+
 * https://gitter.im/audreyr/cookiecutter
 * https://gitter.im/pydanny/cookiecutter-django
 * https://gitter.im/audreyr/cookiecutter-pypackage
@@ -23,7 +25,7 @@ There are two components to the Cookiecutter project:
 
 Anything you want!
 
-If you need some advice as to what to do, here's a few suggestions based on your self-assigned level:
+If you need some advice as to what to do, here are a few suggestions based on your self-assigned level:
 
 * **Very new to programming**:
   * Testing existing Cookiecutter project templates
@@ -35,7 +37,7 @@ If you need some advice as to what to do, here's a few suggestions based on your
 * **Intermediate to Advanced**:
   * Improve documentation (especially needed!)
   * Creating/updating Cookiecutter project templates
-  * Triaging Cookiecutter pull requests
+  * Triaging and reviewing Cookiecutter pull requests
   * Working on Cookiecutter PyPackage, Cookiecutter Django
   * Write tutorials
   * Cooking up and documenting tricks and tips for Cookiecutter in the [advanced usage](http://cookiecutter.readthedocs.io/en/latest/advanced_usage.html) page.
