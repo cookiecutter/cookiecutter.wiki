@@ -16,7 +16,7 @@ There are two components to the Cookiecutter project:
 
 ## Communicate
 
-Join us at PyCon US (look for the Cookiecutter sign) or online June 2-5, 2016. We'll be online from roughly 9am to 6pm PST every day.
+Join us at PyCon US upstairs in Portland Ballroom 253 (look for the Cookiecutter sign) or online June 2-5, 2016. We'll be online from roughly 9am to 6pm PST every day.
 
 * https://gitter.im/audreyr/cookiecutter
 * https://gitter.im/pydanny/cookiecutter-django
