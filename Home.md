@@ -1,1 +1,1 @@
-Welcome to the cookiecutter wiki!
+Sprint wiki are at https://github.com/audreyr/cookiecutter/wiki/PyCon-2016-Cookiecutter-Sprint
