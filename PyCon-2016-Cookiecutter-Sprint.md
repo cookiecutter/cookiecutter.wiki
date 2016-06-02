@@ -9,9 +9,9 @@ There are two components to the Cookiecutter project:
 
 ## Sprint Leads
 
-* Daniel Roy Greenfeld - Main sprint leader, helping people find fun things to do or pairing individuals into groups. 
-* Audrey Roy Greenfeld
-* Elias Dorneles
+* **Daniel Roy Greenfeld** - Main sprint leader, helping people find fun things to do or pairing individuals into groups. 
+* **Audrey Roy Greenfeld**
+* **Elias Dorneles**
 * You? (If you maintain another Cookiecutter template not listed above, you can lead a sprint on your template.)
 
 ## Communicate
