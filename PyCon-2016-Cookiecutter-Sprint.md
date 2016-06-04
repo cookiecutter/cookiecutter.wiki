@@ -17,8 +17,8 @@ There are two components to the Cookiecutter project:
 
 ## Sprint Leads
 
-* **Daniel Roy Greenfeld**
 * **Audrey Roy Greenfeld**
+* **Daniel Roy Greenfeld**
 * **Elias Dorneles**
 * **Carol Willing**
 * You? (If you maintain another Cookiecutter template not listed above, you can lead a sprint on your template.)
